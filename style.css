@@ -1,0 +1,23 @@
+#header-custom {
+    background-image:linear-gradient(rgba(255,255,255,0.5), rgba(25,25,25,0.4)), url(./media/gatto.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no;-repeat;
+
+
+}
+
+#main-title {
+    text-align: center;
+
+}
+
+.cat2 {
+    width: 25%;
+}
+
+.iguana {
+    width: 33%;
+   }
+
